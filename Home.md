@@ -6,4 +6,4 @@
 
 ## 診断結果
 
-[https://github.com/yuudai215/assessment.wiki.git](Results)
+[こちら](Results)
